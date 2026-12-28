@@ -31,6 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="contenu">{children}</main>
         <Footer />
+        {/* Compteur de visites (sans cookie ni identifiant), affiché dans le tableau de bord. */}
+        <script defer src="https://blessdev.xiven.online/m.js" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
